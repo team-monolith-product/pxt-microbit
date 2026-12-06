@@ -18,5 +18,3 @@ jobs:
             "valueFilePath": ["makecode/aws-apne2-dev-service.yaml"]
           }
         }
-    secrets:
-      AUTOMATION_APP_PRIVATE_KEY: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
